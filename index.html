@@ -62,6 +62,10 @@
       --footer-border: rgba(255, 255, 255, 0.08);
       --footer-text: #94a3b8;
       --footer-strong: #e2e8f0;
+      --art-ai: #38bdf8;
+      --art-ohs: #ff9933;
+      --art-wellbeing: #2dd4bf;
+      --art-opacity: 0.36;
     }
 
     html[data-theme="day"] {
@@ -110,6 +114,10 @@
       --footer-border: #cbd5e1;
       --footer-text: #334155;
       --footer-strong: #0f172a;
+      --art-ai: #0284c7;
+      --art-ohs: #d97706;
+      --art-wellbeing: #0d9488;
+      --art-opacity: 0.22;
     }
 
     * {
@@ -411,6 +419,99 @@
       transition: background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
     }
 
+    .banner-frame > *:not(.corner):not(.banner-bg-art):not(.banner-motion-canvas) {
+      position: relative;
+      z-index: 2;
+    }
+
+    .banner-motion-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .banner-bg-art {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+      opacity: var(--art-opacity);
+      mask-image: radial-gradient(ellipse 96% 92% at 50% 50%, rgba(0, 0, 0, 0.32) 26%, rgba(0, 0, 0, 1) 82%);
+      -webkit-mask-image: radial-gradient(ellipse 96% 92% at 50% 50%, rgba(0, 0, 0, 0.32) 26%, rgba(0, 0, 0, 1) 82%);
+    }
+
+    .art-ecg-wave {
+      stroke-dasharray: 14 8;
+      animation: ecgFlow 9s linear infinite;
+    }
+
+    .art-orbit {
+      transform-origin: 600px 245px;
+      animation: artSlowSpin 32s linear infinite;
+    }
+
+    .art-orbit-rev {
+      transform-origin: 600px 245px;
+      animation: artSlowSpinRev 44s linear infinite;
+    }
+
+    .art-ring-left {
+      transform-origin: 145px 245px;
+      animation: artSlowSpin 26s linear infinite;
+    }
+
+    .art-ring-left-rev {
+      transform-origin: 145px 245px;
+      animation: artSlowSpinRev 20s linear infinite;
+    }
+
+    .art-ring-right {
+      transform-origin: 1055px 245px;
+      animation: artSlowSpinRev 28s linear infinite;
+    }
+
+    .art-shield-float {
+      animation: shieldFloat 5.2s ease-in-out infinite;
+    }
+
+    .art-node-pulse {
+      animation: nodeBreath 3s ease-in-out infinite alternate;
+    }
+
+    .art-node-pulse-delay {
+      animation: nodeBreath 3.4s ease-in-out 1.2s infinite alternate;
+    }
+
+    @keyframes ecgFlow {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: -176; }
+    }
+
+    @keyframes artSlowSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes artSlowSpinRev {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+
+    @keyframes shieldFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+
+    @keyframes nodeBreath {
+      0% { opacity: 0.45; }
+      100% { opacity: 1; }
+    }
+
     .corner {
       position: absolute;
       width: 44px;
@@ -459,7 +560,16 @@
 
     @media (prefers-reduced-motion: reduce) {
       h1.lab-title,
-      .ai-blue-highlight {
+      .ai-blue-highlight,
+      .art-ecg-wave,
+      .art-orbit,
+      .art-orbit-rev,
+      .art-ring-left,
+      .art-ring-left-rev,
+      .art-ring-right,
+      .art-shield-float,
+      .art-node-pulse,
+      .art-node-pulse-delay {
         animation: none;
       }
     }
@@ -844,6 +954,126 @@
 
   <main>
     <section class="banner-frame" aria-label="AI OHS Innovation Lab Display Banner">
+      <!-- Live Moving AI Neural & Telemetry Canvas -->
+      <canvas id="banner-motion-canvas" class="banner-motion-canvas" aria-hidden="true"></canvas>
+
+      <!-- Animated Representative AI + Occupational Health & Safety SVG Layer -->
+      <svg
+        class="banner-bg-art"
+        viewBox="0 0 1200 500"
+        preserveAspectRatio="xMidYMid slice"
+        fill="none"
+        aria-hidden="true"
+      >
+        <defs>
+          <linearGradient id="ecgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="var(--art-ai)" stop-opacity="0.95" />
+            <stop offset="50%" stop-color="var(--art-wellbeing)" stop-opacity="0.8" />
+            <stop offset="100%" stop-color="var(--art-ohs)" stop-opacity="0.95" />
+          </linearGradient>
+          <path
+            id="ecgPath"
+            d="M 165 395 L 340 395 L 365 395 L 382 358 L 400 426 L 418 334 L 435 412 L 450 395 L 560 395 L 580 395 L 595 365 L 610 420 L 625 344 L 640 408 L 654 395 L 765 395 L 782 360 L 798 422 L 814 340 L 830 410 L 845 395 L 1030 395"
+          />
+          <path id="neuralPacketPathA" d="M55 130 L135 165 L165 235 L255 255 L230 115" />
+          <path id="neuralPacketPathB" d="M60 355 L155 335 L165 235 L85 245 L135 165" />
+        </defs>
+
+        <!-- Left Wing: Ethical & Explainable AI Neural Network + Rotating Telemetry Rings -->
+        <g stroke="var(--art-ai)">
+          <circle cx="145" cy="245" r="145" stroke-width="1.15" stroke-dasharray="7 9" opacity="0.6" class="art-ring-left" />
+          <circle cx="145" cy="245" r="105" stroke-width="1.25" stroke-dasharray="18 10" opacity="0.68" class="art-ring-left-rev" />
+          <circle cx="145" cy="245" r="65" stroke-width="1" stroke-dasharray="3 6" opacity="0.72" class="art-ring-left" />
+
+          <!-- Neural Network Edges -->
+          <path d="M55 130 L135 165 L230 115 M55 130 L85 245 L165 235 L230 115 M85 245 L60 355 L155 335 L165 235 M135 165 L165 235 L255 255 L230 115 M155 335 L255 255 L220 375 M85 245 L155 335 L220 375" stroke-width="1.4" opacity="0.78" />
+          <path d="M230 115 L310 170 L255 255 L320 320" stroke-width="1.15" stroke-dasharray="5 5" opacity="0.6" class="art-ecg-wave" />
+        </g>
+
+        <!-- Neural Nodes with Breathing Glow -->
+        <g fill="var(--art-ai)">
+          <circle cx="55" cy="130" r="5" class="art-node-pulse" />
+          <circle cx="135" cy="165" r="6" class="art-node-pulse-delay" />
+          <circle cx="230" cy="115" r="5" class="art-node-pulse" />
+          <circle cx="85" cy="245" r="6.5" class="art-node-pulse-delay" />
+          <circle cx="165" cy="235" r="7.5" class="art-node-pulse" />
+          <circle cx="255" cy="255" r="6" class="art-node-pulse-delay" />
+          <circle cx="60" cy="355" r="4.5" class="art-node-pulse" />
+          <circle cx="155" cy="335" r="6" class="art-node-pulse-delay" />
+          <circle cx="220" cy="375" r="5" class="art-node-pulse" />
+          <circle cx="310" cy="170" r="4" opacity="0.75" />
+          <circle cx="320" cy="320" r="4" opacity="0.75" />
+        </g>
+
+        <!-- Moving Neural Signal Packets -->
+        <circle r="4" fill="#ffffff" opacity="0.9">
+          <animateMotion dur="4.6s" repeatCount="indefinite">
+            <mpath href="#neuralPacketPathA" />
+          </animateMotion>
+        </circle>
+        <circle r="3.5" fill="var(--art-wellbeing)" opacity="0.9">
+          <animateMotion dur="5.4s" repeatCount="indefinite">
+            <mpath href="#neuralPacketPathB" />
+          </animateMotion>
+        </circle>
+
+        <!-- Center Faint Counter-Rotating Orbital Halos -->
+        <g opacity="0.38">
+          <circle cx="600" cy="245" r="190" stroke="var(--art-wellbeing)" stroke-width="1.1" stroke-dasharray="10 14" class="art-orbit" />
+          <circle cx="600" cy="245" r="245" stroke="var(--art-ai)" stroke-width="1" stroke-dasharray="5 16" class="art-orbit-rev" />
+        </g>
+
+        <!-- Connecting Biosensor / ECG Telemetry Wave + Live Moving Pulse Beacon -->
+        <use href="#ecgPath" stroke="url(#ecgGrad)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="art-ecg-wave" opacity="0.78" />
+        <circle r="4.5" fill="var(--art-wellbeing)" opacity="0.95">
+          <animateMotion dur="4.2s" repeatCount="indefinite">
+            <mpath href="#ecgPath" />
+          </animateMotion>
+        </circle>
+
+        <!-- Right Wing: Floating Occupational Health & Safety Shield + Rotating Halo -->
+        <g stroke="var(--art-ohs)">
+          <circle cx="1055" cy="245" r="145" stroke-width="1.15" stroke-dasharray="7 9" opacity="0.55" class="art-ring-right" />
+          <circle cx="1055" cy="245" r="108" stroke="var(--art-wellbeing)" stroke-width="1.15" stroke-dasharray="14 8" opacity="0.6" class="art-ring-left" />
+
+          <g class="art-shield-float">
+            <!-- Protective Safety Shield -->
+            <path
+              d="M1055 130 L1145 166 V244 C1145 304 1106 346 1055 368 C1004 346 965 304 965 244 V166 Z"
+              stroke="var(--art-ohs)"
+              stroke-width="2"
+              fill="var(--art-ohs)"
+              fill-opacity="0.07"
+            />
+            <path
+              d="M1055 148 L1129 178 V242 C1129 293 1096 328 1055 347 C1014 328 981 293 981 242 V178 Z"
+              stroke="var(--art-wellbeing)"
+              stroke-width="1.25"
+              stroke-dasharray="6 5"
+              class="art-ecg-wave"
+            />
+
+            <!-- Medical Cross inside Shield -->
+            <path
+              d="M1043 198 H1067 V224 H1093 V248 H1067 V274 H1043 V248 H1017 V224 H1043 Z"
+              stroke="var(--art-ohs)"
+              stroke-width="1.8"
+              fill="var(--art-ohs)"
+              fill-opacity="0.12"
+              class="art-node-pulse"
+            />
+            <!-- Mini Pulse inside Shield Base -->
+            <path
+              d="M1006 298 H1030 L1042 280 L1054 316 L1068 286 L1078 298 H1104"
+              stroke="var(--art-wellbeing)"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </g>
+        </g>
+      </svg>
+
       <span class="corner corner-tl" aria-hidden="true"></span>
       <span class="corner corner-tr" aria-hidden="true"></span>
       <span class="corner corner-bl" aria-hidden="true"></span>
@@ -948,5 +1178,147 @@
   </footer>
 
   <script src="lang.js"></script>
+  <script>
+    (function () {
+      const canvas = document.getElementById("banner-motion-canvas");
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+      if (!ctx) return;
+
+      const prefersReduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      let width = 0;
+      let height = 0;
+      let dpr = 1;
+      let rafId = null;
+
+      function resize() {
+        const rect = canvas.parentElement.getBoundingClientRect();
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = Math.max(rect.width, 320);
+        height = Math.max(rect.height, 240);
+        canvas.width = Math.floor(width * dpr);
+        canvas.height = Math.floor(height * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      const COUNT = 34;
+      const nodes = [];
+      for (let i = 0; i < COUNT; i++) {
+        nodes.push({
+          x: Math.random(),
+          y: Math.random(),
+          vx: (Math.random() - 0.5) * 0.00055,
+          vy: (Math.random() - 0.5) * 0.00055,
+          r: 1.8 + Math.random() * 2.2,
+          tone: i % 3 === 0 ? "ohs" : i % 3 === 1 ? "well" : "ai",
+          phase: Math.random() * Math.PI * 2
+        });
+      }
+
+      function palette() {
+        const isDay = document.documentElement.getAttribute("data-theme") === "day";
+        return isDay
+          ? {
+              ai: "rgba(2, 132, 199, 0.35)",
+              ohs: "rgba(217, 119, 6, 0.32)",
+              well: "rgba(13, 148, 136, 0.32)",
+              line: "rgba(2, 132, 199, ",
+              pulse: "rgba(13, 148, 136, 0.55)"
+            }
+          : {
+              ai: "rgba(56, 189, 248, 0.55)",
+              ohs: "rgba(255, 153, 51, 0.52)",
+              well: "rgba(45, 212, 191, 0.5)",
+              line: "rgba(56, 189, 248, ",
+              pulse: "rgba(45, 212, 191, 0.85)"
+            };
+      }
+
+      let tick = 0;
+      function draw() {
+        if (document.hidden) {
+          rafId = requestAnimationFrame(draw);
+          return;
+        }
+        tick += 0.016;
+        ctx.clearRect(0, 0, width, height);
+        const pal = palette();
+        const maxDist = Math.min(width * 0.16, 175);
+
+        // Update positions
+        for (let i = 0; i < nodes.length; i++) {
+          const n = nodes[i];
+          if (!prefersReduced) {
+            n.x += n.vx;
+            n.y += n.vy;
+            if (n.x < 0.02 || n.x > 0.98) n.vx *= -1;
+            if (n.y < 0.04 || n.y > 0.96) n.vy *= -1;
+          }
+        }
+
+        // Draw synaptic connections & moving data packets
+        for (let i = 0; i < nodes.length; i++) {
+          const a = nodes[i];
+          const ax = a.x * width;
+          const ay = a.y * height;
+
+          for (let j = i + 1; j < nodes.length; j++) {
+            const b = nodes[j];
+            const bx = b.x * width;
+            const by = b.y * height;
+            const dx = ax - bx;
+            const dy = ay - by;
+            const dist = Math.hypot(dx, dy);
+
+            if (dist < maxDist) {
+              const strength = 1 - dist / maxDist;
+              // Fade gently near exact center behind text
+              const midX = (ax + bx) * 0.5;
+              const centerDist = Math.abs(midX - width * 0.5) / (width * 0.5);
+              const mask = 0.32 + 0.68 * Math.min(1, centerDist * 1.15);
+
+              ctx.beginPath();
+              ctx.moveTo(ax, ay);
+              ctx.lineTo(bx, by);
+              ctx.strokeStyle = pal.line + (strength * 0.24 * mask).toFixed(3) + ")";
+              ctx.lineWidth = 1;
+              ctx.stroke();
+
+              // Occasional glowing signal packet moving along link
+              if (!prefersReduced && (i + j) % 7 === 0) {
+                const t = (tick * 0.45 + (i * 0.17)) % 1;
+                const px = ax + (bx - ax) * t;
+                const py = ay + (by - ay) * t;
+                ctx.beginPath();
+                ctx.arc(px, py, 1.6, 0, Math.PI * 2);
+                ctx.fillStyle = pal.pulse;
+                ctx.fill();
+              }
+            }
+          }
+        }
+
+        // Draw floating nodes
+        for (let i = 0; i < nodes.length; i++) {
+          const n = nodes[i];
+          const nx = n.x * width;
+          const ny = n.y * height;
+          const pulseScale = prefersReduced ? 1 : 0.85 + 0.3 * Math.sin(tick * 2 + n.phase);
+          ctx.beginPath();
+          ctx.arc(nx, ny, n.r * pulseScale, 0, Math.PI * 2);
+          ctx.fillStyle = pal[n.tone];
+          ctx.fill();
+        }
+
+        if (!prefersReduced) {
+          rafId = requestAnimationFrame(draw);
+        }
+      }
+
+      resize();
+      window.addEventListener("resize", resize);
+      draw();
+    })();
+  </script>
 </body>
 </html>
