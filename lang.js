@@ -1,13 +1,13 @@
 /**
- * AI OHS Lab — Official Indian Languages Localization (Hindi Default) & Day/Night Theme Controller
- * Covers Hindi (Default), English, and all 22 Eighth Schedule Official Languages of India.
+ * AI OHS Innovation Lab — Official Indian Languages Localization (English Default) & Day/Night Theme Controller
+ * Covers English (Default) and all 22 Eighth Schedule Official Languages of India.
  */
 (function () {
   "use strict";
 
   const LANGUAGES = [
-    { code: "hi", native: "हिन्दी", english: "Hindi (Default)", rtl: false },
-    { code: "en", native: "English", english: "English", rtl: false },
+    { code: "en", native: "English", english: "Default", rtl: false },
+    { code: "hi", native: "हिन्दी", english: "Hindi", rtl: false },
     { code: "as", native: "অসমীয়া", english: "Assamese", rtl: false },
     { code: "bn", native: "বাংলা", english: "Bengali", rtl: false },
     { code: "brx", native: "बर'", english: "Bodo", rtl: false },
@@ -70,7 +70,7 @@
       footerText: "<strong>AI OHS इनोवेशन लैब</strong> — व्यावसायिक स्वास्थ्य विभाग, अखिल भारतीय स्वास्थ्य विज्ञान एवं जन स्वास्थ्य संस्थान (AIIH&amp;PH), कोलकाता (स्वास्थ्य एवं परिवार कल्याण मंत्रालय) एवं क्षेत्रीय श्रम संस्थान (RLI), कोलकाता (DGOSH, श्रम एवं रोजगार मंत्रालय), भारत सरकार",
       backBanner: "डिस्प्ले बैनर",
       portalKicker: "AI OHS इनोवेशन लैब • डिजिटल लॉन्चपैड",
-      portalTitle: "प्रवेश करने के लिए एक अनुप्रयोग चुनें",
+      portalTitle: "प्रवेश करने के लिए एक अनुप्रयोग/मॉड्यूल चुनें",
       portalSubtitle: "<strong>व्यावसायिक स्वास्थ्य विभाग, अखिल भारतीय स्वास्थ्य विज्ञान एवं जन स्वास्थ्य संस्थान (AIIH&amp;PH), कोलकाता</strong> (स्वास्थ्य एवं परिवार कल्याण मंत्रालय) एवं <strong>क्षेत्रीय श्रम संस्थान (RLI), कोलकाता</strong> (DGOSH, श्रम एवं रोजगार मंत्रालय), <strong>भारत सरकार</strong> द्वारा संयुक्त रूप से विकसित।",
       modPrefix: "मॉड्यूल",
       chayaDesc: "कार्यस्थल जोखिम मूल्यांकन और निवारक मार्गदर्शन के लिए व्यावसायिक एवं पर्यावरणीय स्वास्थ्य मंच।",
@@ -116,7 +116,7 @@
       footerText: "<strong>AI OHS Innovation Lab</strong> — Department of Occupational Health, All India Institute of Hygiene &amp; Public Health (AIIH&amp;PH), Kolkata (Ministry of Health &amp; Family Welfare) &amp; Regional Labour Institute (RLI), Kolkata (Directorate General of Occupational Safety &amp; Health, Ministry of Labour &amp; Employment), Government of India",
       backBanner: "Display Banner",
       portalKicker: "AI OHS Innovation Lab • Digital Launchpad",
-      portalTitle: "Select an Application to Enter",
+      portalTitle: "Select an Application/Module to Enter",
       portalSubtitle: "<strong>Department of Occupational Health, All India Institute of Hygiene &amp; Public Health (AIIH&amp;PH), Kolkata</strong> (Ministry of Health &amp; Family Welfare) &amp; <strong>Regional Labour Institute (RLI), Kolkata</strong> (DGOSH, Ministry of Labour &amp; Employment), <strong>Government of India</strong>.",
       modPrefix: "Module",
       chayaDesc: "Occupational & environmental intelligence portal for workplace risk assessment and preventive guidance.",
@@ -162,7 +162,7 @@
       footerText: "<strong>AI OHS ইনোভেশন ল্যাব</strong> — পেশাগত স্বাস্থ্য বিভাগ, AIIH&amp;PH কলকাতা (স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রক) ও RLI কলকাতা (DGOSH, শ্রম ও কর্মসংস্থান মন্ত্রক), ভারত সরকার",
       backBanner: "ডিসপ্লে ব্যানার",
       portalKicker: "AI OHS ইনোভেশন ল্যাব • ডিজিটাল লঞ্চপ্যাড",
-      portalTitle: "প্রবেশ করতে একটি অ্যাপ্লিকেশন নির্বাচন করুন",
+      portalTitle: "প্রবেশ করতে একটি অ্যাপ্লিকেশন/মডিউল নির্বাচন করুন",
       portalSubtitle: "<strong>পেশাগত স্বাস্থ্য বিভাগ, AIIH&amp;PH, কলকাতা</strong> ও <strong>আঞ্চলিক শ্রম প্রতিষ্ঠান (RLI), কলকাতা</strong>, <strong>ভারত সরকার</strong> কর্তৃক যৌথভাবে নির্মিত।",
       modPrefix: "মডিউল",
       chayaDesc: "কর্মক্ষেত্রের ঝুঁকি মূল্যায়ন ও প্রতিরোধমূলক সহায়তার জন্য পেশাগত ও পরিবেশগত স্বাস্থ্য পোর্টাল।",
@@ -208,7 +208,7 @@
       footerText: "<strong>AI OHS ইনোভেশ্যন লেব</strong> — বৃত্তিগত স্বাস্থ্য বিভাগ, AIIH&amp;PH কলকাতা (MoHFW) আৰু RLI কলকাতা (DGOSH, MoLE), ভাৰত চৰকাৰ",
       backBanner: "ডিছপ্লে বেনাৰ",
       portalKicker: "AI OHS ইনোভেশ্যন লেব • ডিজিটেল লঞ্চপেড",
-      portalTitle: "প্ৰৱেশ কৰিবলৈ এটা এপ্লিকেচন বাছনি কৰক",
+      portalTitle: "প্ৰৱেশ কৰিবলৈ এটা এপ্লিকেচন/মডিউল বাছনি কৰক",
       portalSubtitle: "<strong>বৃত্তিগত স্বাস্থ্য বিভাগ, AIIH&amp;PH, কলকাতা</strong> আৰু <strong>আঞ্চলিক শ্ৰম প্ৰতিষ্ঠান (RLI), কলকাতা</strong>, <strong>ভাৰত চৰকাৰ</strong>ৰ দ্বাৰা যুটীয়াভাৱে বিকশিত।",
       modPrefix: "মডিউল",
       chayaDesc: "কৰ্মক্ষেত্ৰৰ বিপদাশংকা মূল্যায়ন আৰু প্ৰতিৰোধমূলক নিৰ্দেশনাৰ বাবে বৃত্তিগত স্বাস্থ্য প'ৰ্টেল।",
@@ -254,7 +254,7 @@
       footerText: "<strong>AI OHS इनोव्हेशन लॅब</strong> — व्यावसायिक आरोग्य विभाग, AIIH&amp;PH कोलकाता (MoHFW) व RLI कोलकाता (DGOSH, MoLE), भारत सरकार",
       backBanner: "डिस्प्ले बॅनर",
       portalKicker: "AI OHS इनोव्हेशन लॅब • डिजिटल लाँचपॅड",
-      portalTitle: "प्रवेश करण्यासाठी एक अनुप्रयोग निवडा",
+      portalTitle: "प्रवेश करण्यासाठी एक अनुप्रयोग/मॉड्यूल निवडा",
       portalSubtitle: "<strong>व्यावसायिक आरोग्य विभाग, AIIH&amp;PH, कोलकाता</strong> आणि <strong>प्रादेशिक कामगार संस्था (RLI), कोलकाता</strong>, <strong>भारत सरकार</strong> यांनी संयुक्तपणे विकसित.",
       modPrefix: "मॉड्यूल",
       chayaDesc: "कामाच्या ठिकाणच्या जोखमीचे मूल्यांकन आणि प्रतिबंधात्मक मार्गदर्शनासाठी व्यावसायिक आरोग्य पोर्टल.",
@@ -300,7 +300,7 @@
       footerText: "<strong>AI OHS ઇનોવેશન લેબ</strong> — વ્યાવસાયિક આરોગ્ય વિભાગ, AIIH&amp;PH કોલકાતા (MoHFW) અને RLI કોલકાતા (DGOSH, MoLE), ભારત સરકાર",
       backBanner: "ડિસ્પ્લે બેનર",
       portalKicker: "AI OHS ઇનોવેશન લેબ • ડિજિટલ લોન્ચપેડ",
-      portalTitle: "પ્રવેશ કરવા માટે એપ્લિકેશન પસંદ કરો",
+      portalTitle: "પ્રવેશ કરવા માટે એક એપ્લિકેશન/મોડ્યુલ પસંદ કરો",
       portalSubtitle: "<strong>વ્યાવસાયિક આરોગ્ય વિભાગ, AIIH&amp;PH, કોલકાતા</strong> અને <strong>પ્રાદેશિક શ્રમ સંસ્થા (RLI), કોલકાતા</strong>, <strong>ભારત સરકાર</strong> દ્વારા સંયુક્ત રીતે વિકસિત.",
       modPrefix: "મોડ્યુલ",
       chayaDesc: "કાર્યસ્થળ જોખમ મૂલ્યાંકન અને નિવારક માર્ગદર્શન માટે વ્યાવસાયિક આરોગ્ય પોર્ટલ.",
@@ -346,7 +346,7 @@
       footerText: "<strong>AI OHS புத்தாக்க ஆய்வகம்</strong> — தொழில்சார் சுகாதாரத் துறை, AIIH&amp;PH கொல்கத்தா (MoHFW) &amp; RLI கொல்கத்தா (DGOSH, MoLE), இந்திய அரசு",
       backBanner: "முகப்பு பேனர்",
       portalKicker: "AI OHS புத்தாக்க ஆய்வகம் • டிஜிட்டல் தளம்",
-      portalTitle: "நுழைய ஒரு செயலியைத் தேர்ந்தெடுக்கவும்",
+      portalTitle: "நுழைய ஒரு செயலி/தொகுதியைத் தேர்ந்தெடுக்கவும்",
       portalSubtitle: "<strong>தொழில்சார் சுகாதாரத் துறை, AIIH&amp;PH, கொல்கத்தா</strong> மற்றும் <strong>மண்டல தொழிலாளர் நிறுவனம் (RLI), கொல்கத்தா</strong>, <strong>இந்திய அரசு</strong> இணைந்து உருவாக்கியது.",
       modPrefix: "தொகுதி",
       chayaDesc: "பணியிட அபாய மதிப்பீடு மற்றும் தடுப்பு வழிகாட்டுதலுக்கான தொழில்சார் சுகாதார போர்ட்டல்.",
@@ -392,7 +392,7 @@
       footerText: "<strong>AI OHS ఇన్నోవేషన్ ల్యాబ్</strong> — వృత్తిపరమైన ఆరోగ్య విభాగం, AIIH&amp;PH కోల్‌కతా (MoHFW) &amp; RLI కోల్‌కతా (DGOSH, MoLE), భారత ప్రభుత్వం",
       backBanner: "డిస్‌ప్లే బ్యానర్",
       portalKicker: "AI OHS ఇన్నోవేషన్ ల్యాబ్ • డిజిటల్ లాంచ్‌ప్యాడ్",
-      portalTitle: "ప్రవేశించడానికి ఒక అప్లికేషన్‌ను ఎంచుకోండి",
+      portalTitle: "ప్రవేశించడానికి ఒక అప్లికేషన్/మాడ్యూల్‌ను ఎంచుకోండి",
       portalSubtitle: "<strong>వృత్తిపరమైన ఆరోగ్య విభాగం, AIIH&amp;PH, కోల్‌కతా</strong> మరియు <strong>ప్రాంతీయ కార్మిక సంస్థ (RLI), కోల్‌కతా</strong>, <strong>భారత ప్రభుత్వం</strong> సంయుక్తంగా అభివృద్ధి చేసినది.",
       modPrefix: "మాడ్యూల్",
       chayaDesc: "పని ప్రదేశ ప్రమాద అంచనా మరియు నివారణ మార్గదర్శకత్వం కోసం ఆరోగ్య పోర్టల్.",
@@ -438,7 +438,7 @@
       footerText: "<strong>AI OHS ಇನ್ನೋವೇಶನ್ ಲ್ಯಾಬ್</strong> — ವೃತ್ತಿಪರ ಆರೋಗ್ಯ ವಿಭಾಗ, AIIH&amp;PH ಕೋಲ್ಕತ್ತಾ (MoHFW) &amp; RLI ಕೋಲ್ಕತ್ತಾ (DGOSH, MoLE), ಭಾರತ ಸರ್ಕಾರ",
       backBanner: "ಡಿಸ್‌ಪ್ಲೇ ಬ್ಯಾನರ್",
       portalKicker: "AI OHS ಇನ್ನೋವೇಶನ್ ಲ್ಯಾಬ್ • ಡಿಜಿಟಲ್ ಲಾಂಚ್‌ಪ್ಯಾಡ್",
-      portalTitle: "ಪ್ರವೇಶಿಸಲು ಅಪ್ಲಿಕೇಶನ್ ಆಯ್ಕೆಮಾಡಿ",
+      portalTitle: "ಪ್ರವೇಶಿಸಲು ಒಂದು ಅಪ್ಲಿಕೇಶನ್/ಮಾಡ್ಯೂಲ್ ಆಯ್ಕೆಮಾಡಿ",
       portalSubtitle: "<strong>ವೃತ್ತಿಪರ ಆರೋಗ್ಯ ವಿಭಾಗ, AIIH&amp;PH, ಕೋಲ್ಕತ್ತಾ</strong> ಮತ್ತು <strong>ಪ್ರಾದೇಶಿಕ ಕಾರ್ಮಿಕ ಸಂಸ್ಥೆ (RLI), ಕೋಲ್ಕತ್ತಾ</strong>, <strong>ಭಾರತ ಸರ್ಕಾರ</strong> ಜಂಟಿಯಾಗಿ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದೆ.",
       modPrefix: "ಮಾಡ್ಯೂಲ್",
       chayaDesc: "ಕೆಲಸದ ಸ್ಥಳದ ಅಪಾಯದ ಮೌಲ್ಯಮಾಪನ ಮತ್ತು ತಡೆಗಟ್ಟುವ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ಆರೋಗ್ಯ ಪೋರ್ಟಲ್.",
@@ -484,7 +484,7 @@
       footerText: "<strong>AI OHS ഇന്നൊവേഷൻ ലാബ്</strong> — തൊഴിൽ ആരോഗ്യ വിഭാഗം, AIIH&amp;PH കൊൽക്കത്ത (MoHFW) &amp; RLI കൊൽക്കത്ത (DGOSH, MoLE), ഭാരത സർക്കാർ",
       backBanner: "ഡിസ്പ്ലേ ബാനർ",
       portalKicker: "AI OHS ഇന്നൊവേഷൻ ലാബ് • ഡിജിറ്റൽ ലോഞ്ച്പാഡ്",
-      portalTitle: "പ്രവേശിക്കാൻ ഒരു ആപ്ലിക്കേഷൻ തിരഞ്ഞെടുക്കുക",
+      portalTitle: "പ്രവേശിക്കാൻ ഒരു ആപ്ലിക്കേഷൻ/മൊഡ്യൂൾ തിരഞ്ഞെടുക്കുക",
       portalSubtitle: "<strong>തൊഴിൽപരമായ ആരോഗ്യ വിഭാഗം, AIIH&amp;PH, കൊൽക്കത്ത</strong>യും <strong>റീജിയണൽ ലേബർ ഇൻസ്റ്റിറ്റ്യൂട്ട് (RLI), കൊൽക്കത്ത</strong>യും, <strong>ഭാരത സർക്കാരും</strong> സംയുക്തമായി വികസിപ്പിച്ചത്.",
       modPrefix: "മൊഡ്യൂൾ",
       chayaDesc: "തൊഴിലിട അപകടസാധ്യതാ വിലയിരുത്തലിനും പ്രതിരോധ മാർഗ്ഗനിർദ്ദേശത്തിനുമുള്ള പോർട്ടൽ.",
@@ -530,7 +530,7 @@
       footerText: "<strong>AI OHS ଇନୋଭେସନ୍ ଲ୍ୟାବ୍</strong> — ବୃତ୍ତିଗତ ସ୍ୱାସ୍ଥ୍ୟ ବିଭାଗ, AIIH&amp;PH କୋଲକାତା (MoHFW) ଏବଂ RLI କୋଲକାତା (DGOSH, MoLE), ଭାରତ ସରକାର",
       backBanner: "ଡିସପ୍ଲେ ବ୍ୟାନର୍",
       portalKicker: "AI OHS ଇନୋଭେସନ୍ ଲ୍ୟାବ୍ • ଡିଜିଟାଲ୍ ଲଞ୍ଚପ୍ୟାଡ୍",
-      portalTitle: "ପ୍ରବେଶ କରିବାକୁ ଏକ ଆପ୍ଲିକେସନ୍ ବାଛନ୍ତୁ",
+      portalTitle: "ପ୍ରବେଶ କରିବାକୁ ଏକ ଆପ୍ଲିକେସନ୍/ମଡ୍ୟୁଲ୍ ବାଛନ୍ତୁ",
       portalSubtitle: "<strong>ବୃତ୍ତିଗତ ସ୍ୱାସ୍ଥ୍ୟ ବିଭାଗ, AIIH&amp;PH, କୋଲକାତା</strong> ଏବଂ <strong>ଆଞ୍ଚଳିକ ଶ୍ରମ ପ୍ରତିଷ୍ଠାନ (RLI), କୋଲକାତା</strong>, <strong>ଭାରତ ସରକାର</strong>ଙ୍କ ଦ୍ୱାରା ମିଳିତ ଭାବେ ବିକଶିତ।",
       modPrefix: "ମଡ୍ୟୁଲ୍",
       chayaDesc: "କର୍ମକ୍ଷେତ୍ର ବିପଦ ମୂଲ୍ୟାଙ୍କନ ଏବଂ ପ୍ରତିରୋଧମୂଳକ ମାର୍ଗଦର୍ଶନ ପାଇଁ ସ୍ୱାସ୍ଥ୍ୟ ପୋର୍ଟାଲ୍।",
@@ -576,7 +576,7 @@
       footerText: "<strong>AI OHS ਇਨੋਵੇਸ਼ਨ ਲੈਬ</strong> — ਕਿੱਤਾਮੁਖੀ ਸਿਹਤ ਵਿਭਾਗ, AIIH&amp;PH ਕੋਲਕਾਤਾ (MoHFW) ਅਤੇ RLI ਕੋਲਕਾਤਾ (DGOSH, MoLE), ਭਾਰਤ ਸਰਕਾਰ",
       backBanner: "ਡਿਸਪਲੇ ਬੈਨਰ",
       portalKicker: "AI OHS ਇਨੋਵੇਸ਼ਨ ਲੈਬ • ਡਿਜੀਟਲ ਲਾਂਚਪੈਡ",
-      portalTitle: "ਦਾਖਲ ਹੋਣ ਲਈ ਇੱਕ ਐਪਲੀਕੇਸ਼ਨ ਚੁਣੋ",
+      portalTitle: "ਦਾਖਲ ਹੋਣ ਲਈ ਇੱਕ ਐਪਲੀਕੇਸ਼ਨ/ਮੌਡਿਊਲ ਚੁਣੋ",
       portalSubtitle: "<strong>ਕਿੱਤਾਮੁਖੀ ਸਿਹਤ ਵਿਭਾਗ, AIIH&amp;PH, ਕੋਲਕਾਤਾ</strong> ਅਤੇ <strong>ਖੇਤਰੀ ਕਿਰਤ ਸੰਸਥਾ (RLI), ਕੋਲਕਾਤਾ</strong>, <strong>ਭਾਰਤ ਸਰਕਾਰ</strong> ਵੱਲੋਂ ਸਾਂਝੇ ਤੌਰ 'ਤੇ ਵਿਕਸਤ।",
       modPrefix: "ਮੌਡਿਊਲ",
       chayaDesc: "ਕੰਮ ਵਾਲੀ ਥਾਂ ਦੇ ਜੋਖਮ ਮੁਲਾਂਕਣ ਅਤੇ ਰੋਕਥਾਮ ਮਾਰਗਦਰਸ਼ਨ ਲਈ ਕਿੱਤਾਮੁਖੀ ਸਿਹਤ ਪੋਰਟਲ।",
@@ -622,7 +622,7 @@
       footerText: "<strong>AI OHS انوویشن لیب</strong> — شعبۂ پیشہ ورانہ صحت، AIIH&amp;PH کولکتہ (MoHFW) اور RLI کولکتہ (DGOSH, MoLE)، حکومتِ ہند",
       backBanner: "ڈسپلے بینر",
       portalKicker: "AI OHS انوویشن لیب • ڈیجیٹل لانچ پیڈ",
-      portalTitle: "داخل ہونے کے لیے ایک ایپلیکیشن منتخب کریں",
+      portalTitle: "داخل ہونے کے لیے ایک ایپلیکیشن/ماڈیول منتخب کریں",
       portalSubtitle: "<strong>شعبۂ پیشہ ورانہ صحت، AIIH&amp;PH، کولکتہ</strong> اور <strong>ریجنل لیبر انسٹی ٹیوٹ (RLI)، کولکتہ</strong>، <strong>حکومتِ ہند</strong> کے اشتراک سے تیار کردہ۔",
       modPrefix: "ماڈیول",
       chayaDesc: "کام کی جگہ کے خطرات کی تشخیص اور حفاظتی رہنمائی کے لیے پیشہ ورانہ صحت پورٹل۔",
@@ -668,7 +668,7 @@
       footerText: "<strong>AI OHS नवोन्मेष-प्रयोगशाला</strong> — व्यावसायिकस्वास्थ्यविभागः, AIIH&amp;PH कोलकाता (MoHFW) तथा RLI कोलकाता (DGOSH, MoLE), भारतसर्वकारः",
       backBanner: "प्रदर्शनपट्टः",
       portalKicker: "AI OHS नवोन्मेष-प्रयोगशाला • डिजिटल-मञ्चः",
-      portalTitle: "प्रवेशाय एकम् अनुप्रयोगं चिनुत",
+      portalTitle: "प्रवेशाय एकम् अनुप्रयोगं/विभागं चिनुत",
       portalSubtitle: "<strong>व्यावसायिकस्वास्थ्यविभागः, AIIH&amp;PH, कोलकाता</strong> तथा <strong>क्षेत्रीयश्रमसंस्थानम् (RLI), कोलकाता</strong>, <strong>भारतसर्वकारः</strong> द्वारा संयुक्ततया विकसितम्।",
       modPrefix: "विभागः",
       chayaDesc: "कार्यस्थलसंकटमूल्याङ्कनाय निवारकमार्गदर्शनाय च व्यावसायिकस्वास्थ्यमञ्चः।",
@@ -714,7 +714,7 @@
       footerText: "<strong>AI OHS इनोभेसन ल्याब</strong> — व्यावसायिक स्वास्थ्य विभाग, AIIH&amp;PH कोलकाता (MoHFW) र RLI कोलकाता (DGOSH, MoLE), भारत सरकार",
       backBanner: "डिस्प्ले ब्यानर",
       portalKicker: "AI OHS इनोभेसन ल्याब • डिजिटल लन्चप्याड",
-      portalTitle: "प्रवेश गर्न एउटा अनुप्रयोग छान्नुहोस्",
+      portalTitle: "प्रवेश गर्न एउटा अनुप्रयोग/मोड्युल छान्नुहोस्",
       portalSubtitle: "<strong>व्यावसायिक स्वास्थ्य विभाग, AIIH&amp;PH, कोलकाता</strong> र <strong>क्षेत्रीय श्रम संस्थान (RLI), कोलकाता</strong>, <strong>भारत सरकार</strong>द्वारा संयुक्त रूपमा विकसित।",
       modPrefix: "मोड्युल",
       chayaDesc: "कार्यस्थल जोखिम मूल्याङ्कन र रोकथाम मार्गदर्शनका लागि व्यावसायिक स्वास्थ्य पोर्टल।",
@@ -760,7 +760,7 @@
       footerText: "<strong>AI OHS इनोव्हेशन लॅब</strong> — वेवसायीक भलायकी विभाग, AIIH&amp;PH कोलकाता (MoHFW) आनी RLI कोलकाता (DGOSH, MoLE), भारत सरकार",
       backBanner: "डिस्प्ले बॅनर",
       portalKicker: "AI OHS इनोव्हेशन लॅब • डिजिटल लाँचपॅड",
-      portalTitle: "भितर सरपाक एक अॅप्लिकेशन वेंचात",
+      portalTitle: "भितर सरपाक एक अॅप्लिकेशन/मॉड्यूल वेंचात",
       portalSubtitle: "<strong>वेवसायीक भलायकी विभाग, AIIH&amp;PH, कोलकाता</strong> आनी <strong>प्रादेशीक कामगार संस्था (RLI), कोलकाता</strong>, <strong>भारत सरकार</strong> हांणी संयुक्तपणान विकसित.",
       modPrefix: "मॉड्यूल",
       chayaDesc: "कामाच्या जाग्यार धोक्याचें मुल्यांकन आनी प्रतिबंधक मार्गदर्शना खातीर भलायकी पोर्टल.",
@@ -806,7 +806,7 @@
       footerText: "<strong>AI OHS इनोवेशन लैब</strong> — व्यावसायिक स्वास्थ्य विभाग, AIIH&amp;PH कोलकाता (MoHFW) आ RLI कोलकाता (DGOSH, MoLE), भारत सरकार",
       backBanner: "डिस्प्ले बैनर",
       portalKicker: "AI OHS इनोवेशन लैब • डिजिटल लॉन्चपैड",
-      portalTitle: "प्रवेश करबाक लेल एकटा अनुप्रयोग चुनू",
+      portalTitle: "प्रवेश करबाक लेल एकटा अनुप्रयोग/मॉड्यूल चुनू",
       portalSubtitle: "<strong>व्यावसायिक स्वास्थ्य विभाग, AIIH&amp;PH, कोलकाता</strong> आ <strong>क्षेत्रीय श्रम संस्थान (RLI), कोलकाता</strong>, <strong>भारत सरकार</strong> द्वारा संयुक्त रूप सँ विकसित।",
       modPrefix: "मॉड्यूल",
       chayaDesc: "कार्यस्थल जोखिम मूल्यांकन आ निवारक मार्गदर्शन लेल व्यावसायिक स्वास्थ्य पोर्टल।",
@@ -852,7 +852,7 @@
       footerText: "<strong>AI OHS इनोवेशन लैब</strong> — पेशेवर सेहत विभाग, AIIH&amp;PH कोलकाता (MoHFW) ते RLI कोलकाता (DGOSH, MoLE), भारत सरकार",
       backBanner: "डिस्प्ले बैनर",
       portalKicker: "AI OHS लैब • डिजिटल लांचपैड",
-      portalTitle: "दाखिल होने लेई इक एप्लीकेशन चुनो",
+      portalTitle: "दाखिल होने लेई इक एप्लीकेशन/मॉड्यूल चुनो",
       portalSubtitle: "<strong>पेशेवर सेहत विभाग, AIIH&amp;PH, कोलकाता</strong> ते <strong>क्षेत्रीय श्रम संस्थान (RLI), कोलकाता</strong>, <strong>भारत सरकार</strong> द्वारा सांझे तौर पर विकसित।",
       modPrefix: "मॉड्यूल",
       chayaDesc: "कम करने दी थाह् दे जोखिम मूल्यांकन ते बचाव मार्गदर्शन लेई सेहत पोर्टल।",
@@ -898,7 +898,7 @@
       footerText: "<strong>AI OHS इनोवेशन लैब</strong> — खामानि सावस्रि बिफान, AIIH&amp;PH कोलकाता (MoHFW) आरो RLI कोलकाता (DGOSH, MoLE), भारत सरकार",
       backBanner: "बेनार",
       portalKicker: "AI OHS लैब • डिजिटल लन्चपेड",
-      portalTitle: "हाबनो थाखाय मोनसे एप्लिकेसन सायख'",
+      portalTitle: "हाबनो थाखाय मोनसे एप्लिकेसन/मड्युल सायख'",
       portalSubtitle: "<strong>खामानि सावस्रि बिफान, AIIH&amp;PH, कोलकाता</strong> आरो <strong>RLI कोलकाता</strong>, <strong>भारत सरकार</strong> जों लोगोसे दानाय।",
       modPrefix: "मड्युल",
       chayaDesc: "खामानि जायगानि जेंना सुजुनाय आरो सावस्रि नायबिजिरग्रा पर्टेल।",
@@ -944,7 +944,7 @@
       footerText: "<strong>AI OHS ইনোভেশ্যন লেব</strong> — ওক্যুপেস্নেল হেল্থ বিভাগ, AIIH&amp;PH কলকাতা (MoHFW) অমসুং RLI কলকাতা (DGOSH, MoLE), ভারত সরকার",
       backBanner: "দিস্প্লে বেনর",
       portalKicker: "AI OHS ইনোভেশ্যন লেব • দিজিতেল লোঞ্চপেদ",
-      portalTitle: "চঙশিন্নবগীদমক এপ্লিকেসন অমা খনবীয়ু",
+      portalTitle: "চঙশিন্নবগীদমক এপ্লিকেসন/মোদ্যুল অমা খনবীয়ু",
       portalSubtitle: "<strong>ওক্যুপেস্নেল হেল্থ বিভাগ, AIIH&amp;PH, কলকাতা</strong> অমসুং <strong>RLI কলকাতা</strong>, <strong>ভারত সরকার</strong>না পুন্না শেমগৎপা।",
       modPrefix: "মোদ্যুল",
       chayaDesc: "থবক তৌফমগী খুদোংথীবা য়েংশিন্নবা অমসুং ঙাকথোক্নবা ওক্যুপেস্নেল হেল্থ পোর্টেল।",
@@ -990,7 +990,7 @@
       footerText: "<strong>AI OHS ᱤᱱᱚᱵᱷᱮᱥᱚᱱ ᱞᱮᱵᱽ</strong> — AIIH&amp;PH ᱠᱚᱞᱠᱟᱛᱟ (MoHFW) ᱟᱨ RLI ᱠᱚᱞᱠᱟᱛᱟ (DGOSH, MoLE), ᱥᱤᱧᱚᱛ ᱥᱚᱨᱠᱟᱨ",
       backBanner: "ᱵᱮᱱᱟᱨ",
       portalKicker: "AI OHS ᱤᱱᱚᱵᱷᱮᱥᱚᱱ ᱞᱮᱵᱽ • ᱰᱤᱡᱤᱴᱟᱞ ᱢᱟᱸᱪ",
-      portalTitle: "ᱵᱚᱞᱚᱱ ᱞᱟᱹᱜᱤᱫ ᱢᱤᱫ ᱮᱯᱞᱤᱠᱮᱥᱚᱱ ᱵᱟᱪᱷᱟᱣ ᱢᱮ",
+      portalTitle: "ᱵᱚᱞᱚᱱ ᱞᱟᱹᱜᱤᱫ ᱢᱤᱫ ᱮᱯᱞᱤᱠᱮᱥᱚᱱ/ᱢᱚᱰᱭᱩᱞ ᱵᱟᱪᱷᱟᱣ ᱢᱮ",
       portalSubtitle: "<strong>AIIH&amp;PH, ᱠᱚᱞᱠᱟᱛᱟ</strong> ᱟᱨ <strong>RLI ᱠᱚᱞᱠᱟᱛᱟ</strong>, <strong>ᱥᱤᱧᱚᱛ ᱥᱚᱨᱠᱟᱨ</strong> ᱛᱮ ᱡᱚᱯᱲᱟᱣ ᱛᱮᱭᱟᱨ।",
       modPrefix: "ᱢᱚᱰᱭᱩᱞ",
       chayaDesc: "ᱠᱟᱹᱢᱤ ᱴᱷᱟᱶ ᱨᱮ ᱟᱱᱟᱴ ᱵᱤᱰᱟᱹᱣ ᱟᱨ ᱥᱟᱢᱲᱟᱣ ᱞᱟᱹᱜᱤᱫ ᱦᱚᱲᱢᱚ ᱥᱟᱶᱟᱨ ᱯᱚᱨᱴᱟᱞ।",
@@ -1036,7 +1036,7 @@
       footerText: "<strong>AI OHS انوویشن لیب</strong> — AIIH&amp;PH کولکتہ (MoHFW) تہ RLI کولکتہ (DGOSH, MoLE)، حکومتِ ہند",
       backBanner: "ڈسپلے بینر",
       portalKicker: "AI OHS انوویشن لیب • ڈیجیٹل لانچ پیڈ",
-      portalTitle: "داخل گژھنہ باپتھ اک ایپلیکیشن ژارو",
+      portalTitle: "داخل گژھنہ باپتھ اک ایپلیکیشن/ماڈیول ژارو",
       portalSubtitle: "<strong>AIIH&amp;PH کولکتہ</strong> تہ <strong>RLI کولکتہ</strong>، <strong>حکومتِ ہند</strong> طرفہ مشترکہ طور تیار۔",
       modPrefix: "ماڈیول",
       chayaDesc: "کامہ جایہ خطرن ہنز جانچ تہ حفاظتی رہنمائی باپتھ صحت پورٹل۔",
@@ -1082,7 +1082,7 @@
       footerText: "<strong>AI OHS انوويشن ليب</strong> — AIIH&amp;PH ڪولڪتا (MoHFW) ۽ RLI ڪولڪتا (DGOSH, MoLE)، حڪومتِ هند",
       backBanner: "ڊسپلي بينر",
       portalKicker: "AI OHS انوويشن ليب • ڊجيٽل لانچ پيڊ",
-      portalTitle: "داخل ٿيڻ لاءِ هڪ ايپليڪيشن چونڊيو",
+      portalTitle: "داخل ٿيڻ لاءِ هڪ ايپليڪيشن/ماڊيول چونڊيو",
       portalSubtitle: "<strong>AIIH&amp;PH ڪولڪتا</strong> ۽ <strong>RLI ڪولڪتا</strong>، <strong>حڪومتِ هند</strong> پاران گڏيل طور تيار ڪيل.",
       modPrefix: "ماڊيول",
       chayaDesc: "ڪم جي جڳهه جي خطرن جي جائزي ۽ رهنمائي لاءِ صحت پورٽل.",
@@ -1100,7 +1100,7 @@
     }
   };
 
-  let currentLang = "hi";
+  let currentLang = "en";
   let currentTheme = "night";
 
   function getInitialLang() {
@@ -1111,7 +1111,7 @@
       const saved = localStorage.getItem("ai_ohs_lang");
       if (saved && T[saved]) return saved;
     } catch (_) {}
-    return "hi";
+    return "en";
   }
 
   function getInitialTheme() {
@@ -1154,7 +1154,7 @@
   function applyLanguage(code) {
     const langMeta = LANGUAGES.find((l) => l.code === code) || LANGUAGES[0];
     currentLang = langMeta.code;
-    const dict = Object.assign({}, SHARED_LEADERSHIP, T[langMeta.code] || T.hi);
+    const dict = Object.assign({}, SHARED_LEADERSHIP, T[langMeta.code] || T.en);
 
     document.documentElement.lang = langMeta.code;
     document.documentElement.dir = langMeta.rtl ? "rtl" : "ltr";
@@ -1202,7 +1202,7 @@
         const opt = document.createElement("option");
         opt.value = lang.code;
         opt.textContent =
-          lang.code === "hi"
+          lang.code === "en"
             ? `${lang.native} — ${lang.english}`
             : `${lang.native} (${lang.english})`;
         select.appendChild(opt);
