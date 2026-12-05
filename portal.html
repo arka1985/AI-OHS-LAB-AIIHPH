@@ -410,11 +410,11 @@
       color: var(--text-main);
     }
 
-    /* 6-Module Grid */
+    /* 8-Module Grid */
     .modules-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1.45rem;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1.25rem;
     }
 
     .module-btn {
@@ -466,6 +466,8 @@
     .mod-air        { --accent: #10b981; --accent-soft: rgba(16, 185, 129, 0.22); }
     .mod-firstaid   { --accent: #f43f5e; --accent-soft: rgba(244, 63, 94, 0.22); }
     .mod-pulmoview  { --accent: #06b6d4; --accent-soft: rgba(6, 182, 212, 0.22); }
+    .mod-aloha      { --accent: #f97316; --accent-soft: rgba(249, 115, 22, 0.22); }
+    .mod-mental     { --accent: #f472b6; --accent-soft: rgba(244, 114, 182, 0.22); }
 
     /* High-contrast module accents for Day Mode */
     html[data-theme="day"] .mod-chaya      { --accent: #b45309; --accent-soft: rgba(180, 83, 9, 0.14); }
@@ -474,6 +476,12 @@
     html[data-theme="day"] .mod-air        { --accent: #047857; --accent-soft: rgba(4, 120, 87, 0.14); }
     html[data-theme="day"] .mod-firstaid   { --accent: #be123c; --accent-soft: rgba(190, 18, 60, 0.14); }
     html[data-theme="day"] .mod-pulmoview  { --accent: #0e7490; --accent-soft: rgba(14, 116, 144, 0.14); }
+    html[data-theme="day"] .mod-aloha      { --accent: #c2410c; --accent-soft: rgba(194, 65, 12, 0.14); }
+    html[data-theme="day"] .mod-mental     { --accent: #be185d; --accent-soft: rgba(190, 24, 93, 0.14); }
+
+    .mod-mental::before {
+      background: linear-gradient(90deg, #f472b6 0%, #38bdf8 100%);
+    }
 
     .card-top {
       display: flex;
@@ -690,7 +698,7 @@
       color: var(--footer-strong);
     }
 
-    @media (max-width: 1024px) {
+    @media (max-width: 1180px) {
       .modules-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
@@ -1017,10 +1025,14 @@
         <div>
           <div class="card-top">
             <div class="icon-box" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 3v9"></path>
-                <path d="M12 12c-2.5 0-4.5-1.5-5.8-1.5C4.4 10.5 3 12.2 3 15c0 3 1.8 5 4.2 5 1.8 0 3.3-1 3.8-3"></path>
-                <path d="M12 12c2.5 0 4.5-1.5 5.8-1.5 1.8 0 3.2 1.7 3.2 4.5 0 3-1.8 5-4.2 5-1.8 0-3.3-1-3.8-3"></path>
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9.5 6.8C7.6 6.8 5.2 9.2 4.1 13.2C3.3 16.2 3.5 19.2 5.4 19.8C7.1 20.3 9.4 19.3 10.2 17.8C10.5 17.2 10.5 15.5 10.4 13.2C10.3 10.1 10.3 6.8 9.5 6.8Z" fill="currentColor" fill-opacity="0.14"></path>
+                <path d="M14.5 6.8C16.4 6.8 18.8 9.2 19.9 13.2C20.7 16.2 20.5 19.2 18.6 19.8C16.9 20.3 14.6 19.3 13.8 17.8C13.5 17.2 13.5 15.5 13.6 13.2C13.7 10.1 13.7 6.8 14.5 6.8Z" fill="currentColor" fill-opacity="0.14"></path>
+                <path d="M12 3v6.8"></path>
+                <path d="M12 9.8l-3.2 2.8"></path>
+                <path d="M12 9.8l3.2 2.8"></path>
+                <path d="M8.8 12.6l-1.5 2.4"></path>
+                <path d="M15.2 12.6l1.5 2.4"></path>
               </svg>
             </div>
             <span class="module-num"><span data-i18n="modPrefix">Module</span> 06</span>
@@ -1032,6 +1044,73 @@
         </div>
         <div class="card-footer">
           <span class="enter-pill" data-i18n="pulmoBtn">Enter PulmoView</span>
+          <span class="launch-circle" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </span>
+        </div>
+      </a>
+
+      <!-- 7th: ALOHA Threat Zone Analysis -->
+      <a
+        href="https://arka1985.github.io/ALOHA_BUILDING/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="module-btn mod-aloha"
+      >
+        <div>
+          <div class="card-top">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                <line x1="12" y1="9" x2="12" y2="13"></line>
+                <line x1="12" y1="17" x2="12.01" y2="17"></line>
+              </svg>
+            </div>
+            <span class="module-num"><span data-i18n="modPrefix">Module</span> 07</span>
+          </div>
+          <h2 class="module-title" data-i18n="alohaTitle">ALOHA Threat Zone Analysis</h2>
+          <p class="module-desc" data-i18n="alohaDesc">
+            An AI-Assisted Tool for Emergency Preparedness and Response Assistance.
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="enter-pill" data-i18n="alohaBtn">Enter ALOHA Threat Zone</span>
+          <span class="launch-circle" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </span>
+        </div>
+      </a>
+
+      <!-- 8th: Workers Mental Health -->
+      <a
+        href="workers_mental_health.html"
+        data-internal-nav
+        class="module-btn mod-mental"
+      >
+        <div>
+          <div class="card-top">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+                <path d="M12 10v4"></path>
+                <path d="M10 12h4"></path>
+              </svg>
+            </div>
+            <span class="module-num"><span data-i18n="modPrefix">Module</span> 08</span>
+          </div>
+          <h2 class="module-title" data-i18n="mhTitle">Workers Mental Health</h2>
+          <p class="module-desc" data-i18n="mhDesc">
+            Multilingual Self-Check Suite for Anxiety (GAD-7), Depression (PHQ-9), Well-Being (WHO-5), Psychological Distress (K10) &amp; 24×7 Tele-MANAS 14416 Support.
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="enter-pill" data-i18n="mhBtn">Enter Mental Health Check</span>
           <span class="launch-circle" aria-hidden="true">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
               <line x1="7" y1="17" x2="17" y2="7"></line>
